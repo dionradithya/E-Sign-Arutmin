@@ -1,4 +1,4 @@
-export const TENANT_DOMAIN = "https://bumiresources.sharepoint.com";
+export const TENANT_DOMAIN = "https://arutmin.sharepoint.com";
 export const SITES_ESIGN = "sites/ESign";
 export const LIST_PROCESS = "Approvals Process";
 export const LIST_TASKS = "Tasks";
